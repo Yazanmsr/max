@@ -1,0 +1,39 @@
+head	1.2;
+access;
+symbols;
+locks
+	maximumpowerjo:1.2; strict;
+comment	@# @;
+
+
+1.2
+date	2016.11.13.11.08.28;	author maximumpowerjo;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2016.11.13.11.08.26;	author maximumpowerjo;	state Exp;
+branches;
+next	;
+
+
+desc
+@@
+
+
+1.2
+log
+@"Modified by /usr/local/cpanel/cpanel "
+@
+text
+@info:$6$uNXv1DR3twTIc/Ik$9Ymlu1mqVOXGOfAAO4cXAY7HxOEj9EkAC2bNK/MYp81sP9x2fPf.qj2e8Ravd2qBGTPkUj7Yo8cYuZnq0ldR//:17118::::::
+@
+
+
+1.1
+log
+@"Modified by /usr/local/cpanel/cpanel "
+@
+text
+@d1 1
+@

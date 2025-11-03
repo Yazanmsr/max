@@ -1,0 +1,98 @@
+@import url(http://fonts.googleapis.com/earlyaccess/droidarabickufi.css);
+html {
+	
+}
+body {
+    text-align: right;
+    font-family: "Droid Arabic Kufi",sans-serif;
+}
+p{
+    direction: rtl;
+}
+.nav-pills>li {
+    float: right;
+}
+.slider-title .line {
+    left: 60px;
+}
+.owl-carousel .owl-nav {
+    left: 5px;
+    right: auto;
+}
+.col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9 {
+   
+}
+@media (min-width: 992px){
+#header .header-nav-main nav > ul > li.dropdown .dropdown-menu {
+    
+    text-align: right;
+}
+#header .header-nav-main {
+    direction: rtl;
+}
+}
+.mobile-side-menu li .mmenu-toggle {
+    left: 0;
+}
+.mobile-side-menu li li a:before {
+    content: "\f104";
+}
+.page-header .breadcrumb {
+    float: right;
+        direction: rtl;
+}
+.page-header .breadcrumb > li + li:before {
+    content: '\f053' !important;
+}
+.toolbar .sorter .sort-by {
+    float: right !important;
+    margin-left: 15px;
+}
+.form-control {
+    direction: rtl;
+}
+.contact-info {
+    direction: rtl;
+}
+abbr[title], abbr[data-original-title] {
+    margin-right: 0;
+    margin-left: 20px;
+}
+.float-right{
+    float:right;
+}
+.product-price-box .product-price {
+    direction: rtl;
+}
+    
+#footer .contact i {
+    float: right;
+    margin: 7px 0 10px 8px;
+}
+#footer .links li i, #footer .features li i {
+    margin-left: 3px;
+    margin-right:0;
+    float: right;
+}
+.sidebar-search .btn-default {
+    left: 12px;
+    top: 10px;
+}
+#footer .contact p {
+    direction: ltr;
+}
+#header .header-dropdown .header-dropdownmenu li {
+    text-align: left;
+}
+.form-col .form-group {
+    direction: rtl;
+}
+.form-col h3 {
+    text-align: right !important;
+}
+#header .cart-dropdown .cart-dropdownmenu .cart-totals {
+    direction: rtl;
+}
+.product-detail-qty-cart{   
+    margin: 4px -5px 0px 5px;
+}
