@@ -1,9 +1,16 @@
 <style>
     .white{
-        color:white;
+        color:white !important;
         font-weight:bold;
     }
     
+#header .header-body {
+  border-top: 0px solid #1eb4d6 !important;
+  border-bottom: 0px solid #e1e1e1 !important;
+  padding: 0;
+  background: transparent !important;
+  min-height: unset !important;
+}
 </style>
 
 <!DOCTYPE html>
@@ -46,7 +53,7 @@ $(document).ready(function() {
   <style>
 
 /* Navbar positioning and transparency */
-.navbar {
+.body {
     position: absolute; /* Keep it on top of the slider */
     top: 0;
     width: 100%;
@@ -194,8 +201,16 @@ $(document).ready(function() {
     <body>
 
 
-<nav class="navbar navbar-expand-lg navbar-overlay">
-                                <div class="container">
+
+        <div class="body">
+            <header id="header" data-plugin-options="{'stickyEnabled': true, 'stickyEnableOnBoxed': true, 'stickyEnableOnMobile': false,  'stickyStartAt': 180, 'stickySetTop': '-180px', 'stickyChangeLogo': false}">
+                <div class="header-body" style="top: 0px;">
+              
+                  
+                    <div class="header-container header-nav header-nav-center">
+                        <div class="container">
+                            <div class="header-nav-main">
+                                <nav>
                                     <ul class="nav nav-pills" id="mainNav">
                                         <li><a class="white" href="<?php echo $sub; ?>home">Home</a></li>
                                         <li><a class="white" href="<?php echo $sub; ?>about-us">Who We Are</a></li>
@@ -203,17 +218,16 @@ $(document).ready(function() {
 
 
                                         <li class="dropdown">
-                                            <a class="white" class="dropdown-toggle" href="#">
+                                            <a class="dropdown-toggle white" href="#">
                                                 Our Products
                                             </a>
-                                            <ul class="dropdown-menu">
+                                            <ul class="dropdown-menu white">
                                                 <?php
                                                 $MainType = $itemModel->fetchAllMain_type();
                                                 if ($MainType) {
-                                                    
                                                     foreach ($MainType as $catMain) {
 
-                                                        echo '<li><a class="white" href="' . $sub . 'products/' . $catMain['id'] . '/' . slug($catMain['name_eng']) . '">' . $catMain['name_eng'] . '</a></li>';
+                                                        echo '<li><a href="' . $sub . 'products/' . $catMain['id'] . '/' . slug($catMain['name_eng']) . '">' . $catMain['name_eng'] . '</a></li>';
                                                     }
                                                 }
                                                 ?>
@@ -222,14 +236,17 @@ $(document).ready(function() {
                                         </li>
 
                                         <li>
-                                            <a  class="white" href="<?php echo $sub; ?>contact">
+                                            <a class="white" href="<?php echo $sub; ?>contact">
                                                 Contact Us 
                                             </a>
                                         </li>
                                     </ul>
-                                </div>
-</nav>
-
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
 
             <div class="mobile-nav">
                 <div class="mobile-nav-wrapper">
@@ -269,3 +286,7 @@ $(document).ready(function() {
             </div>
 
             <div id="mobile-menu-overlay"></div>
+
+
+
+     </div>

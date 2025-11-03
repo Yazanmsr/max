@@ -1,35 +1,79 @@
-<?php include 'include/header.php'; ?>
+<?php include_once 'include/header_function.php'; ?>
+  <!-- Swiper CSS -->
+<?php include_once "head.php";?>
+
+
+
+<?php include_once "nav.php";?>
+
+  <!-- Swiper Slider -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <?php
+        $slideModel = new gallery();
+        $slideSet = $slideModel->fetchAll(0, 0);
+        if ($slideSet) {
+          foreach ($slideSet as $slide) {
+            $url = '../data/image/0/' . $slide['photoName'];
+      ?>
+        <div class="swiper-slide">
+          <img class="swiper-slide-img" src="<?php echo $url;?>" alt="">
+          <div class="caption">
+            <h2><?php echo $slide['caption_eng']; ?></h2>
+            <img src="img/logo.png" alt="Logo">
+          </div>
+        </div>
+      <?php }} ?>
+    </div>
+
+    <!-- Arrows -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const swiper = new Swiper(".mySwiper", {
+      direction: "vertical",
+      loop: true,
+      autoplay: {
+        delay: 4000,
+        disableOnInteraction: false,
+      },
+      speed: 900,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div role="main" class="main">
 
-    <div class="slider-container rev_slider_wrapper" style="height: 500px;">
-        <div id="revolutionSlider" class="slider rev_slider manual">
-            <ul>
-                <?php
-                $slideModel = new gallery();
-                $slideSet = $slideModel->fetchAll(0, 0);
-                if ($slideSet) {
 
-                    foreach ($slideSet as $slide) {
-                        echo '<li data-transition="fade">
-				<img src="../data/image/0/' . $slide['photoName'] . '"  
-					alt="' . $slide['caption_ar'] . '"
-					data-bgposition="center center" 
-					data-bgfit="cover" 
-					data-bgrepeat="no-repeat"
-					class="rev-slidebg">
 
-				<div class="tp-caption"
-					data-x="center"
-					data-y="center"
-					data-start="1200"
-					data-transform_in="z:0;rX:0;rY:0;rZ:0;sX:0.9;sY:0.9;skX:0;skY:0;opacity:0;s:1000;" style="z-index: 4;"><img src="../img/logo.png" alt="' . $website_title_ar . '"></div>
-			      </li>';
-                    }
-                }
-                ?>
-            </ul>
-        </div>
-    </div>
+<?php include_once 'include/header.php'; ?>
 
 
 

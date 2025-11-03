@@ -1,5 +1,20 @@
 
-<br><br><br>
+<style>
+  .spacer {
+    height: 60px; /* adjust as needed */
+  }
+
+  /* Hide spacer on mobile (screens 767px or smaller) */
+  @media (max-width: 767px) {
+    .spacer {
+      display: none;
+    }
+  }
+</style>
+
+<div class="spacer"></div>
+
+
 <header id="header" data-plugin-options="{'stickyEnabled': true, 'stickyEnableOnBoxed': true, 'stickyEnableOnMobile': false,  'stickyStartAt': 180, 'stickySetTop': '-180px', 'stickyChangeLogo': false}" style="min-height: 147px;">
 <div class="header-top">
                         <div class="container">
